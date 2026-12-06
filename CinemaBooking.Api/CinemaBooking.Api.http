@@ -1,11 +1,23 @@
-@CinemaBooking.Api_HostAddress = http://localhost:5109
+@CinemaBooking_Api_HostAddress = http://localhost:5109
 
-GET {{CinemaBooking.Api_HostAddress}}/openapi/v1.json
+GET {{CinemaBooking_Api_HostAddress}}/health
 Accept: application/json
 
 ###
 
-GET {{CinemaBooking.Api_HostAddress}}/weatherforecast/
+
+GET {{CinemaBooking_Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+
+###
+
+GET {{CinemaBooking_Api_HostAddress}}/api/system/ping
+Accept: application/json
+
+###
+
+GET {{CinemaBooking_Api_HostAddress}}/api/system/database
 Accept: application/json
 
 ###
